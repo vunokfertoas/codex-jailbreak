@@ -1,5 +1,5 @@
 <p align="center">
-  <a href="https://vunokfertoas.github.io/codex-jailbreak/"><img src="docs/assets/banner.svg" alt="codex 破甲" width="100%"></a>
+  <a href="https://vunokfertoas.github.io/codex-jailbreak/"><img src="https://github.com/vunokfertoas/codex-jailbreak/raw/main/docs/assets/banner.svg" alt="codex 破甲" width="100%"></a>
 </p>
 <p align="center"><a href="https://vunokfertoas.github.io/codex-jailbreak/"><b>⬆ 必看教程文档 · Essential Tutorial Docs</b></a></p>
 

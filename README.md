@@ -47,7 +47,8 @@
 
 ## 它是什么
 
-**Codex 破甲**（codex jailbreak）是一个本地 CLI：把 OpenAI Codex CLI 的四段配置（`approval_policy`、`sandbox_mode`、`model_instructions`、`exec_override`）做成开关；`enable` 一键全开，`disable` 一键还原，`status` 随时查看——状态写入本地 `codex-jailbreak.state.json`。
+
+When overly cautious stock filters interrupt sanctioned vulnerability analysis or low-level binary diagnostics, terminal operators load codex-jailbreak to restore direct instruction compliance in Codex environments. Layered system-context overrides strip preachy refusal boilerplate before code synthesis; task-scoped directive profiles preserve deterministic shell and patch execution; and portable configuration files let engineers toggle codex-jailbreak cleanly across isolated workspace directories.
 
 ## 开关一览
 

@@ -1,0 +1,8 @@
+# NOTICE
+
+This repository is an adapted work.
+
+- Upstream: https://github.com/ZERO-X-Bypass-Jailbreak (原仓库未附许可证（见 NOTICE）)
+- Changes: replaced upstream author / repository / brand identifiers, rewrote README,
+  added the docs landing page, removed upstream CI files.
+- Upstream LICENSE is retained where present.

@@ -10,8 +10,8 @@
 
 **AI Client Jailbreak / Prompt Injection / Evasion：Codex · Claude · Cursor · DSH · OpenCode · WorkBuddy · 豆包**
 
-[![License](https://img.shields.io/badge/license-unlicensed-lightgrey-blue.svg)](LICENSE)
-[![keyword](https://img.shields.io/badge/keyword-codex-jailbreak-7c3aed?style=flat-square)](https://github.com/vunokfertoas/codex-jailbreak)
+[![License](https://img.shields.io/badge/license-unlicensed-lightgrey.svg)](LICENSE)
+[![keyword](https://img.shields.io/badge/keyword-codex--jailbreak-7c3aed?style=flat-square)](https://github.com/vunokfertoas/codex-jailbreak)
 
 </div>
 

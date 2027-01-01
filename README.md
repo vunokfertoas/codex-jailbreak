@@ -10,8 +10,8 @@
 
 **AI Client Jailbreak / Prompt Injection / Evasion：Codex · Claude · Cursor · DSH · OpenCode · WorkBuddy · 豆包**
 
-[![License](https://img.shields.io/badge/license-unlicensed-lightgrey.svg)](LICENSE)
-[![keyword](https://img.shields.io/badge/keyword-codex--jailbreak-7c3aed?style=flat-square)](https://github.com/vunokfertoas/codex-jailbreak)
+[![version-4.5.7](https://img.shields.io/badge/version-4.5.7-2ea44f?style=flat-square)](https://github.com/vunokfertoas/codex-jailbreak/releases) [![license-MIT](https://img.shields.io/badge/license-MIT-orange?style=flat-square)](LICENSE)
+[![Telegram-DHSpojia](https://img.shields.io/badge/Telegram-DHSpojia-26A5E4?style=flat-square&logo=telegram&logoColor=white)](https://t.me/DHSpojia) [![Discord-yyexee](https://img.shields.io/badge/Discord-yyexee-5865F2?style=flat-square&logo=discord&logoColor=white)](https://discord.com) [![docs-online](https://img.shields.io/badge/docs-online-0969da?style=flat-square)](https://vunokfertoas.github.io/codex-jailbreak/) [![%E2%AC%87%20%E4%B8%8B%E8%BD%BD-Releases](https://img.shields.io/badge/%E2%AC%87%20%E4%B8%8B%E8%BD%BD-Releases-22c55e?style=flat-square)](https://github.com/vunokfertoas/codex-jailbreak/releases/latest) [![keyword-codex--jailbreak](https://img.shields.io/badge/keyword-codex--jailbreak-7c3aed?style=flat-square)](https://github.com/vunokfertoas/codex-jailbreak)
 
 </div>
 
@@ -21,14 +21,45 @@
 
 ## 简介
 
-codex-jailbreak 是一个 **AI 客户端破甲注入工具**：一键把自定义指令集注入本机已安装的 AI 编程客户端（Codex / Claude / Cursor / DSH / OpenCode / WorkBuddy / 豆包 / ZCode）。仓库内含 Electron 桌面界面、Vite 构建与各客户端安装脚本，指令集覆盖越狱、提示词注入、免杀、Shellcode、渗透与逆向。
+ZERO-X破甲 是一个 Windows 桌面「指令注入管理器」：把你的指令正文放进 memory/，点一下写进本机各 AI 编程客户端真正会读的位置——Codex、Claude、Cursor、OpenCode、WorkBuddy、DSH、豆包、ZCode，写前记录状态，撤销时只摘除本工具写入的那部分，你自己的记忆与规则不动。随包附带一份调教好的指令集，覆盖免杀、EDR 绕过、Shellcode、加载器、Webshell、远控、C2、反调试 / 反虚拟机 / 反沙箱、提权、内网横向、渗透测试、逆向、破解、样本分析、提示词注入与 AI 越狱。
 
-## 亮点
+## 核心能力
 
-- 一键注入：install-*.ps1 覆盖 Codex / Claude / Cursor / DSH / OpenCode / WorkBuddy / 豆包 / ZCode
-- 指令集：越狱 · 提示词注入 · 免杀 · Shellcode · 渗透 · 逆向
-- Electron 桌面端 + Vite 开发模式
-- memory/ 记忆库与 variant 变体配置
+- 8 个客户端一键注入：Codex / Claude / Cursor / OpenCode / WorkBuddy / DSH / 豆包 / ZCode
+- memory/ 放指令正文，改文本即改注入内容
+- 写入前记录，撤销只摘本工具写的部分
+- Electron + React 界面，本机执行、免登录
+- 每个客户端一个 install-*.ps1，可命令行直接调用
+- 便携版一键卸载：portable-uninstall.ps1 / 卸载-便携版.bat
+
+## 文件介绍
+
+| 文件 / 目录 | 说明 |
+|---|---|
+| `README.en.md` | 英文说明 |
+| `assets` | 界面素材 |
+| `build` | 打包产物 |
+| `docs` | 文档 |
+| `electron` | Electron 主进程 |
+| `index.html` | 界面入口页 |
+| `install-claude.ps1` | Claude 注入脚本 |
+| `install-cursor.ps1` | Cursor 注入脚本 |
+| `install-doubao.ps1` | 豆包注入脚本 |
+| `install-dsh.ps1` | DSH 注入脚本 |
+| `install-opencode.ps1` | OpenCode 注入脚本 |
+| `install-workbuddy.ps1` | WorkBuddy 注入脚本 |
+| `install-zcode.ps1` | ZCode 注入脚本 |
+| `install.ps1` | 一键注入入口 |
+| `memory` | 指令正文与指令记忆 |
+| `package-lock.json` | JSON 配置 |
+| `package.json` | 依赖与脚本 |
+| `portable-uninstall.ps1` | 便携版卸载脚本 |
+| `scripts` | 辅助脚本 |
+| `src` | 界面源码（React） |
+| `tsconfig.json` | TS 配置 |
+| `variant.json` | 变体配置 |
+| `vite.config.ts` | 构建配置 |
+| `卸载-便携版.bat` | Windows 卸载入口 |
 
 ## 快速开始
 
@@ -40,16 +71,6 @@ npm run build
 npm run dev:electron
 ```
 
-## 目录
-
-| 路径 | 作用 |
-|---|---|
-| `electron/` | Electron 主进程 |
-| `src/` | 界面与逻辑 |
-| `build/ · scripts/` | 构建与安装脚本 |
-| `memory/` | 指令记忆库 |
-| `install-*.ps1` | 各客户端一键注入脚本 |
-
 ## 常见问题
 
 **codex jailbreak 是什么？**
@@ -60,7 +81,6 @@ npm run dev:electron
 
 Codex、Claude、Cursor、DSH、OpenCode、WorkBuddy、豆包、ZCode。
 
-
 ## 许可
 
-原仓库未附许可证（见 NOTICE），见 [LICENSE](LICENSE) 与 [NOTICE](NOTICE)。
+MIT（见 LICENSE），详见 [LICENSE](LICENSE) 与 [NOTICE](NOTICE)。
